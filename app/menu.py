@@ -1,2 +1,2 @@
-PRICE = 5
+PRICE = 6
 SEATS = 40
