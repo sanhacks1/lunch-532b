@@ -1,0 +1,2 @@
+PRICE = 5
+SEATS = 40
